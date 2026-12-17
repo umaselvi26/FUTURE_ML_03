@@ -31,7 +31,7 @@ Resume Dataset by Snehaan Bhawal (Kaggle): https://www.kaggle.com/datasets/sneha
 ![Category Distribution](category_distribution.png)
 
 ### Top 10 Candidates for Data Analyst
-![Top 10 Ranking](top10_ranking.png)
+![Top 10 Ranking](top_10_ranking.png)
 
 ## Output
 - Top 10 ranked candidates for every job role
