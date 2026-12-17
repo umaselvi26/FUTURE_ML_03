@@ -1,0 +1,31 @@
+Job_Role,Rank,ID,Category,similarity,skill_match,final_score,matched_skills,missing_skills
+Data Analyst,1,18448085,AUTOMOBILE,1.0,0.8,0.92,"['python', 'sql', 'statistics', 'data analysis', 'data visualization', 'pandas', 'tableau', 'excel']","['power bi', 'communication']"
+Data Analyst,2,42156237,DIGITAL-MEDIA,0.937,0.5,0.762,"['python', 'sql', 'power bi', 'tableau', 'excel']","['statistics', 'data analysis', 'data visualization', 'pandas', 'communication']"
+Data Analyst,3,12011623,ENGINEERING,0.719,0.7,0.712,"['python', 'sql', 'statistics', 'data analysis', 'data visualization', 'pandas', 'tableau']","['power bi', 'excel', 'communication']"
+Data Analyst,4,21156767,CONSULTANT,0.706,0.4,0.584,"['python', 'sql', 'data analysis', 'data visualization']","['statistics', 'pandas', 'power bi', 'tableau', 'excel', 'communication']"
+Data Analyst,5,62994611,AGRICULTURE,0.567,0.6,0.58,"['python', 'sql', 'data visualization', 'pandas', 'tableau', 'communication']","['statistics', 'data analysis', 'power bi', 'excel']"
+Data Analyst,6,12351749,SALES,0.566,0.5,0.539,"['statistics', 'data analysis', 'tableau', 'excel', 'communication']","['python', 'sql', 'data visualization', 'pandas', 'power bi']"
+Data Analyst,7,21866029,HEALTHCARE,0.423,0.6,0.494,"['sql', 'data analysis', 'data visualization', 'tableau', 'excel', 'communication']","['python', 'statistics', 'pandas', 'power bi']"
+Data Analyst,8,14871762,BUSINESS-DEVELOPMENT,0.555,0.4,0.493,"['python', 'sql', 'tableau', 'excel']","['statistics', 'data analysis', 'data visualization', 'pandas', 'power bi', 'communication']"
+Data Analyst,9,26585242,HEALTHCARE,0.495,0.4,0.457,"['sql', 'data analysis', 'tableau', 'excel']","['python', 'statistics', 'data visualization', 'pandas', 'power bi', 'communication']"
+Data Analyst,10,10265057,INFORMATION-TECHNOLOGY,0.395,0.5,0.437,"['python', 'sql', 'statistics', 'excel', 'communication']","['data analysis', 'data visualization', 'pandas', 'power bi', 'tableau']"
+ML Engineer,1,34953092,BANKING,1.0,0.167,0.667,"['python', 'machine learning']","['deep learning', 'nlp', 'pandas', 'numpy', 'scikit-learn', 'tensorflow', 'pytorch', 'feature engineering', 'git', 'docker']"
+ML Engineer,2,50328713,ENGINEERING,0.671,0.5,0.603,"['python', 'machine learning', 'pandas', 'scikit-learn', 'tensorflow', 'git']","['deep learning', 'nlp', 'numpy', 'pytorch', 'feature engineering', 'docker']"
+ML Engineer,3,12011623,ENGINEERING,0.779,0.25,0.568,"['python', 'machine learning', 'pandas']","['deep learning', 'nlp', 'numpy', 'scikit-learn', 'tensorflow', 'pytorch', 'feature engineering', 'git', 'docker']"
+ML Engineer,4,28505854,ENGINEERING,0.779,0.167,0.534,"['machine learning', 'tensorflow']","['python', 'deep learning', 'nlp', 'pandas', 'numpy', 'scikit-learn', 'pytorch', 'feature engineering', 'git', 'docker']"
+ML Engineer,5,22946204,AUTOMOBILE,0.776,0.167,0.532,"['python', 'machine learning']","['deep learning', 'nlp', 'pandas', 'numpy', 'scikit-learn', 'tensorflow', 'pytorch', 'feature engineering', 'git', 'docker']"
+ML Engineer,6,12351749,SALES,0.628,0.083,0.41,['machine learning'],"['python', 'deep learning', 'nlp', 'pandas', 'numpy', 'scikit-learn', 'tensorflow', 'pytorch', 'feature engineering', 'git', 'docker']"
+ML Engineer,7,21156767,CONSULTANT,0.488,0.167,0.359,"['python', 'machine learning']","['deep learning', 'nlp', 'pandas', 'numpy', 'scikit-learn', 'tensorflow', 'pytorch', 'feature engineering', 'git', 'docker']"
+ML Engineer,8,27152464,ENGINEERING,0.475,0.167,0.352,"['python', 'git']","['machine learning', 'deep learning', 'nlp', 'pandas', 'numpy', 'scikit-learn', 'tensorflow', 'pytorch', 'feature engineering', 'docker']"
+ML Engineer,9,18448085,AUTOMOBILE,0.362,0.333,0.351,"['python', 'pandas', 'numpy', 'scikit-learn']","['machine learning', 'deep learning', 'nlp', 'tensorflow', 'pytorch', 'feature engineering', 'git', 'docker']"
+ML Engineer,10,12144825,AVIATION,0.4,0.25,0.34,"['python', 'git', 'docker']","['machine learning', 'deep learning', 'nlp', 'pandas', 'numpy', 'scikit-learn', 'tensorflow', 'pytorch', 'feature engineering']"
+HR Executive,1,14640322,HR,1.0,0.857,0.943,"['recruitment', 'onboarding', 'payroll', 'employee engagement', 'talent acquisition', 'communication']",['leadership']
+HR Executive,2,20925036,HR,0.949,0.857,0.912,"['recruitment', 'payroll', 'employee engagement', 'talent acquisition', 'communication', 'leadership']",['onboarding']
+HR Executive,3,89512321,BPO,0.955,0.714,0.859,"['recruitment', 'employee engagement', 'talent acquisition', 'communication', 'leadership']","['onboarding', 'payroll']"
+HR Executive,4,30862904,HR,0.831,0.857,0.842,"['recruitment', 'onboarding', 'payroll', 'talent acquisition', 'communication', 'leadership']",['employee engagement']
+HR Executive,5,44476983,HR,0.8,0.857,0.823,"['recruitment', 'payroll', 'employee engagement', 'talent acquisition', 'communication', 'leadership']",['onboarding']
+HR Executive,6,13376919,HR,0.961,0.429,0.748,"['recruitment', 'employee engagement', 'talent acquisition']","['onboarding', 'payroll', 'communication', 'leadership']"
+HR Executive,7,13520837,HR,0.671,0.857,0.745,"['recruitment', 'onboarding', 'payroll', 'talent acquisition', 'communication', 'leadership']",['employee engagement']
+HR Executive,8,18557164,HR,0.849,0.571,0.738,"['employee engagement', 'talent acquisition', 'communication', 'leadership']","['recruitment', 'onboarding', 'payroll']"
+HR Executive,9,18827609,HR,0.755,0.714,0.738,"['recruitment', 'onboarding', 'talent acquisition', 'communication', 'leadership']","['payroll', 'employee engagement']"
+HR Executive,10,19179079,HR,0.637,0.857,0.725,"['recruitment', 'onboarding', 'payroll', 'talent acquisition', 'communication', 'leadership']",['employee engagement']
